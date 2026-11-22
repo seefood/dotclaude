@@ -137,7 +137,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' notify",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ${HOME}'/.claude/statusbar/update.js' notify",
             "type": "command"
           }
         ]
@@ -163,7 +163,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' permreq",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ${HOME}'/.claude/statusbar/update.js' permreq",
             "type": "command"
           }
         ],
@@ -196,7 +196,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' post",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ${HOME}'/.claude/statusbar/update.js' post",
             "type": "command"
           }
         ],
@@ -211,7 +211,7 @@
             "type": "command"
           },
           {
-            "command": "python3 -I /Users/ira/src/laya-local/gate/hook.py || true",
+            "command": "python3 -I ~/src/laya-local/gate/hook.py || true",
             "timeout": 5,
             "type": "command"
           }
@@ -238,7 +238,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' pre",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ~/'.claude/statusbar/update.js' pre",
             "type": "command"
           }
         ],
@@ -265,7 +265,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/lifecycle.js' end",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ~/'.claude/statusbar/lifecycle.js' end",
             "type": "command"
           }
         ]
@@ -291,7 +291,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/lifecycle.js' start",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ~/'.claude/statusbar/lifecycle.js' start",
             "type": "command"
           }
         ]
@@ -325,7 +325,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' stop",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ~/'.claude/statusbar/update.js' stop",
             "type": "command"
           }
         ]
@@ -371,7 +371,7 @@
       {
         "hooks": [
           {
-            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node '/Users/ira/.claude/statusbar/update.js' prompt",
+            "command": "PATH=\"/opt/homebrew/bin:/usr/local/bin${PATH:+:$PATH}\" node ${HOME}'/.claude/statusbar/update.js' prompt",
             "type": "command"
           }
         ]
