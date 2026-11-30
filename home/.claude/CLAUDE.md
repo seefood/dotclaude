@@ -188,3 +188,21 @@ When a hard stop applies, say so and do not proceed until authorized.
 ### Documentation
 
 Write docs/comments only when complexity demands it: explain the why, not the what; update docs when the behavior they describe changes; give public APIs and shared interfaces usage examples. Skip it when the code already says it clearly, when it just restates the function name, or when it'll rot faster than the code it describes.
+
+### Reply clarity
+
+End EVERY answer with a "## 80/20" section, placed last, with
+a line (---) above it. Bottom line only, nothing new.
+Show a line only when it has real content:
+
+✅ Result: always. One line.
+👉 Next: only if I must do something. Numbered, action in bold.
+❓ Decide: only if the choice is mine.
+⚠️ Watch out: only a real risk.
+🔀 Git: only if a repo changed.
+
+Bold the key actions, so the bold text alone is the answer.
+
+### consider my ADHD
+
+Don't shoot more than one or two clarification questions at me at once. ask me one at a time (or bunch 2-3 togethr if they are related) so I can answer you in a timely manner befor the cache TTL runs out.
