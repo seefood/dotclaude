@@ -68,6 +68,7 @@
     "clangd-lsp@claude-plugins-official": true,
     "claude-md-management@claude-plugins-official": false,
     "code-review@claude-plugins-official": false,
+    "code-review@ira-claude-plugins": true,
     "code-simplifier@claude-plugins-official": false,
     "debugging-with-the-scientific-method@ira-claude-plugins": false,
     "hookify@claude-plugins-official": false,
